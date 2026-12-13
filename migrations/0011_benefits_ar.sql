@@ -1,0 +1,2 @@
+ALTER TABLE payment_plans
+  ADD COLUMN IF NOT EXISTS benefits_ar TEXT[] NOT NULL DEFAULT '{}';
